@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://wuddaheck.notion.site/Public-efe78380ee41432696617559b38a7aa1",
+      "permanent": true
+    }
+  ]
+}
